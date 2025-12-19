@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <fieldset>
+        <legend>Выберите хобби</legend>
+        <div class="form-group">
+            <label class="lable_name">Вариант (radio):</label>
+            <div class="radio-group">
+                <input type="radio" class="radio-input" id="option1" name="radio_option" value="option1" checked>
+                <label for="option1">Рисование</label>
+                <input type="radio" class="radio-input" id="option2" name="radio_option" value="option2">
+                <label for="option2">Плавание</label>
+                <input type="radio" class="radio-input" id="option3" name="radio_option" value="option3">
+                <label for="option3">Кулинария</label>
+            </div>
+            <small>Можно выбрать только один пункт.</small>
+        </div>
+
+        <div class="form-group">
+            <label class="lable_name">Предпочтения (checkbox):</label>
+            <div class="checkbox-group">
+                <input type="checkbox" class="checkbox-input" id="featureA" name="checkbox_option" value="featureA"
+                    checked>
+                <label class="checkbox-label">Чай</label>
+                <input type="checkbox" class="checkbox-input" id="featureB" name="checkbox_option" value="featureB">
+                <label class="checkbox-label">Кофе</label>
+                <input type="checkbox" class="checkbox-input" id="featureC" name="checkbox_option" value="featureC">
+                <label class="checkbox-label">Какао</label>
+            </div>
+            <small>Можно выбрать несколько вариантов.</small>
+        </div>
+
+    </fieldset>
+
+</body>
+
+</html>
